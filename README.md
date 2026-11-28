@@ -14,7 +14,7 @@ This is a multi-skill repository containing custom agentic capabilities designed
 
 ## Available Skills
 
-### 1. [Phased Research Workflow (im-researcher)](file:///c:/Proyects/Skills/im-skills/im-researcher/README.md)
+### 1. [Phased Research Workflow (im-researcher)](./im-researcher/README.md)
 A structured, multi-phase research workflow with persistent disk state, project-scoped isolation, and mandatory human-in-the-loop validation gates.
 - **Workflow Phases**:
   1. **Mapping and Scope**: Define motivation, goals, scope, and criteria.
